@@ -1,337 +1,522 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sankul Garg - Lead Developer | Portfolio</title>
-    <meta name="description" content="Sankul Garg - Experienced Java Developer with 9 years in software development specializing in Fintech domain. Lead Technical Developer at Zeta.">
-    <meta property="og:title" content="Sankul Garg - Lead Developer Portfolio">
-    <meta property="og:description" content="Experienced Java Developer with 9 years in software development with strong focus on Fintech domain">
-    <meta property="og:type" content="website">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sankul Garg — Engineering Leader | Payments, AI &amp; Platforms</title>
+<meta name="description" content="Sankul Garg is an Engineering Manager / Lead Technical Development at Zeta, leading a 14-engineer payments team across 4 banks and 4 networks at 3,000 TPS peak. 10+ years building payments, AI/GenAI and platform systems. Open to leadership roles in Dubai, Singapore, EU, US and Bangalore.">
+<meta name="author" content="Sankul Garg">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.sankulgarg.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sankul Garg — Engineering Leader | Payments, AI &amp; Platforms">
+<meta property="og:description" content="Leading payments engineering at 3,000 TPS peak. 14 engineers · 4 banks · 4 networks · GenAI/RAG · MCP agent testing. 10+ years.">
+<meta property="og:url" content="https://www.sankulgarg.com/">
+<meta property="og:site_name" content="Sankul Garg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sankul Garg — Engineering Leader">
+<meta name="twitter:description" content="Payments · AI/GenAI · Platforms. Engineering Manager at Zeta. 10+ years, 14-engineer team, 3,000 TPS peak.">
+<meta name="theme-color" content="#07090f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2307090f'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Georgia,serif' fill='%23c9a86a' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Sankul Garg","jobTitle":"Engineering Manager / Lead Technical Development","worksFor":{"@type":"Organization","name":"Zeta"},"url":"https://www.sankulgarg.com","email":"connect@sankulgarg.com","sameAs":["https://in.linkedin.com/in/sankul-garg","https://github.com/SankulGarg"],"address":{"@type":"PostalAddress","addressLocality":"Gurgaon","addressCountry":"IN"}}
+</script>
+<style>
+:root{
+  --bg:#07090f; --bg2:#0b0e17; --surface:#10141f; --surface2:#141927;
+  --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
+  --text:#eef0f6; --muted:#9aa3b8; --faint:#6b748c;
+  --gold:#c9a86a; --gold2:#e6c98c; --teal:#2dd4bf; --violet:#8b7cf6;
+  --grad:linear-gradient(120deg,#e6c98c 0%,#c9a86a 35%,#2dd4bf 100%);
+  --radius:20px; --max:1180px;
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",-apple-system,Segoe UI,Roboto,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--gold);color:#07090f}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* ambient background */
+.ambient{position:fixed;inset:0;z-index:-2;background:
+  radial-gradient(900px 520px at 85% -10%,rgba(139,124,246,.16),transparent 60%),
+  radial-gradient(820px 520px at -10% 18%,rgba(45,212,191,.10),transparent 60%),
+  radial-gradient(700px 500px at 50% 110%,rgba(201,168,106,.10),transparent 60%),
+  var(--bg)}
+.grid-bg{position:fixed;inset:0;z-index:-1;opacity:.35;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:72px 72px;
+  mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  background:rgba(7,9,15,.72);border-bottom:1px solid var(--line)}
+.nav-in{max-width:var(--max);margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:.02em}
+.logo-mark{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-family:var(--serif);font-size:20px;color:#07090f;background:var(--grad)}
+.logo small{display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.nav-links{display:flex;gap:30px;font-size:14px;color:var(--muted)}
+.nav-links a{transition:color .25s}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{font-size:13.5px;font-weight:600;padding:10px 18px;border-radius:999px;color:#07090f;background:var(--grad);transition:transform .25s,box-shadow .25s}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 10px 28px rgba(201,168,106,.28)}
+.burger{display:none;background:none;border:1px solid var(--line2);border-radius:10px;width:42px;height:42px;cursor:pointer;color:var(--text);font-size:18px}
+@media(max-width:820px){
+  .nav-links{position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;padding:10px 24px 18px;background:rgba(7,9,15,.97);border-bottom:1px solid var(--line);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 0;border-bottom:1px solid var(--line)}
+  .burger{display:grid;place-items:center}
+  .nav-cta{display:none}
+}
+
+/* hero */
+.hero{padding:168px 0 84px;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);
+  border:1px solid rgba(201,168,106,.35);background:rgba(201,168,106,.07);padding:8px 16px;border-radius:999px}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 0 rgba(45,212,191,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(45,212,191,.55)}70%{box-shadow:0 0 0 9px rgba(45,212,191,0)}100%{box-shadow:0 0 0 0 rgba(45,212,191,0)}}
+h1{font-family:var(--serif);font-weight:300;font-size:clamp(46px,7.4vw,88px);line-height:1.04;letter-spacing:-.015em;margin:30px 0 8px;max-width:15ch}
+h1 em{font-style:italic;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-role{font-size:clamp(17px,2.2vw,21px);color:var(--muted);max-width:62ch;margin-top:18px}
+.hero-role strong{color:var(--text);font-weight:600}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.btn{font-size:15px;font-weight:600;padding:15px 28px;border-radius:999px;transition:transform .25s,box-shadow .25s,border-color .25s,background .25s;display:inline-flex;align-items:center;gap:9px}
+.btn-primary{color:#07090f;background:var(--grad)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(201,168,106,.30)}
+.btn-ghost{border:1px solid var(--line2);color:var(--text);background:rgba(255,255,255,.02)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.35)}
+.hero-meta{margin-top:26px;font-size:13.5px;color:var(--faint);display:flex;flex-wrap:wrap;gap:8px 22px}
+.hero-meta span::before{content:"◆";color:var(--gold);font-size:8px;margin-right:9px;vertical-align:2px}
+
+/* metrics */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:72px}
+.metric{background:linear-gradient(160deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;position:relative;overflow:hidden;transition:transform .35s,border-color .35s}
+.metric::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:var(--grad);opacity:.75}
+.metric:hover{transform:translateY(-4px);border-color:var(--line2)}
+.metric b{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,48px);line-height:1;display:block}
+.metric b sup{font-size:.45em;color:var(--gold2)}
+.metric span{display:block;margin-top:10px;font-size:13px;color:var(--muted);line-height:1.5}
+@media(max-width:900px){.metrics{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.metrics{grid-template-columns:1fr 1fr;gap:12px}.metric{padding:20px 16px}}
+
+/* sections */
+section{padding:96px 0}
+.sec-head{max-width:760px;margin-bottom:52px}
+.sec-kicker{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);margin-bottom:16px}
+h2{font-family:var(--serif);font-weight:300;font-size:clamp(34px,4.6vw,54px);line-height:1.12;letter-spacing:-.01em}
+h2 em{font-style:italic;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sec-sub{color:var(--muted);margin-top:16px;font-size:16.5px;max-width:62ch}
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--line2),transparent)}
+
+/* about / pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pillar{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;transition:transform .35s,border-color .35s}
+.pillar:hover{transform:translateY(-4px);border-color:rgba(201,168,106,.4)}
+.pillar .num{font-family:var(--mono);font-size:12px;color:var(--gold2);letter-spacing:.2em}
+.pillar h3{font-family:var(--serif);font-weight:400;font-size:24px;margin:14px 0 10px}
+.pillar p{color:var(--muted);font-size:15px}
+@media(max-width:900px){.pillars{grid-template-columns:1fr}}
+
+/* experience */
+.role{display:grid;grid-template-columns:220px 1fr;gap:36px;padding:42px 0;border-top:1px solid var(--line)}
+.role:last-child{border-bottom:1px solid var(--line)}
+.role-when{font-family:var(--mono);font-size:13px;color:var(--faint);padding-top:6px;line-height:1.9}
+.role-when b{color:var(--gold2);font-weight:500;display:block;font-size:14px}
+.role h3{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3vw,32px);line-height:1.2}
+.role h3 span{color:var(--muted);font-size:.72em}
+.role .scope{color:var(--muted);margin:12px 0 20px;max-width:68ch;font-size:15.5px}
+.wins{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;list-style:none}
+.wins li{font-size:14.5px;color:var(--muted);padding-left:22px;position:relative}
+.wins li::before{content:"→";position:absolute;left:0;color:var(--teal)}
+.wins b{color:var(--text);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--muted);border:1px solid var(--line2);padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.02)}
+@media(max-width:820px){.role{grid-template-columns:1fr;gap:14px}.wins{grid-template-columns:1fr}}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.project{background:linear-gradient(165deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;display:flex;flex-direction:column;transition:transform .35s,border-color .35s}
+.project:hover{transform:translateY(-5px);border-color:rgba(45,212,191,.45)}
+.project .kind{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+.project h3{font-family:var(--serif);font-weight:400;font-size:25px;margin:14px 0 10px}
+.project p{color:var(--muted);font-size:14.5px;flex:1}
+.project .stat{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--faint)}
+.project .stat b{color:var(--gold2);font-weight:600}
+.project a.more{margin-top:16px;font-size:14px;font-weight:600;color:var(--text)}
+.project a.more:hover{color:var(--gold2)}
+@media(max-width:900px){.projects{grid-template-columns:1fr}}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill-group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.skill-group h3{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);font-weight:600;margin-bottom:18px}
+.skill-group ul{list-style:none}
+.skill-group li{font-size:14.5px;color:var(--muted);padding:8px 0;border-bottom:1px dashed var(--line)}
+.skill-group li:last-child{border-bottom:none}
+.skill-group li b{color:var(--text);font-weight:500}
+@media(max-width:900px){.skills{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.skills{grid-template-columns:1fr}}
+
+/* recognition */
+.recog{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.recog-card{border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;background:radial-gradient(420px 220px at 100% 0%,rgba(201,168,106,.10),transparent 65%),var(--surface)}
+.recog-card h3{font-family:var(--serif);font-weight:400;font-size:23px;margin-bottom:10px}
+.recog-card p{color:var(--muted);font-size:15px}
+.recog-card .meta{font-family:var(--mono);font-size:12px;color:var(--faint);margin-top:16px;letter-spacing:.06em}
+@media(max-width:820px){.recog{grid-template-columns:1fr}}
+
+/* contact */
+.contact{text-align:center;padding:120px 0 100px}
+.contact h2{font-size:clamp(40px,6vw,72px);max-width:16ch;margin:0 auto}
+.contact p{color:var(--muted);max-width:56ch;margin:22px auto 0;font-size:16.5px}
+.contact .hero-ctas{justify-content:center}
+.open-to{margin-top:44px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.open-to span{font-size:13px;color:var(--muted);border:1px solid var(--line2);border-radius:999px;padding:8px 16px;background:rgba(255,255,255,.02)}
+.open-to span b{color:var(--gold2);font-weight:600}
+
+footer{border-top:1px solid var(--line);padding:36px 0 44px}
+.foot{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;font-size:13.5px;color:var(--faint)}
+.foot-links{display:flex;gap:26px}
+.foot-links a:hover{color:var(--text)}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.6,.2,1),transform .8s cubic-bezier(.2,.6,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-    <!-- Header/Navigation -->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <div class="nav__brand">
-                <h3>Sankul Garg</h3>
-            </div>
-            <div class="nav__menu" id="nav-menu">
-                <ul class="nav__list">
-                    <li class="nav__item">
-                        <a href="#home" class="nav__link active-link">Home</a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#about" class="nav__link">About</a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#experience" class="nav__link">Experience</a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#skills" class="nav__link">Skills</a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#projects" class="nav__link">Projects</a>
-                    </li>
-                    <li class="nav__item">
-                        <a href="#contact" class="nav__link">Contact</a>
-                    </li>
-                </ul>
-                <div class="nav__close" id="nav-close">
-                    <i class="nav__close-icon">✕</i>
-                </div>
-            </div>
-            <div class="nav__toggle" id="nav-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </nav>
-    </header>
+<div class="ambient" aria-hidden="true"></div>
+<div class="grid-bg" aria-hidden="true"></div>
 
-    <!-- Main Content -->
-    <main class="main">
-        <!-- Hero Section -->
-        <section class="hero section" id="home">
-            <div class="hero__container container">
-                <div class="hero__content">
-                    <div class="hero__data">
-                        <h1 class="hero__title">
-                            Hi, I'm <span class="hero__name">Sankul Garg</span>
-                        </h1>
-                        <h2 class="hero__subtitle">Turns Coffee Into Code</h2>
-                        <p class="hero__description">
-                            Experienced Java Developer with 9 years in software development with strong focus on Fintech domain, building scalable, high-performance solutions.
-                        </p>
-                        <div class="hero__buttons">
-                            <a href="#contact" class="btn btn--primary hero__btn">Contact Me</a>
-                            <a href="mailto:gargsankul@gmail.com" class="btn btn--outline hero__btn">Mail</a>
-                            <a href="https://drive.google.com/file/d/13N2R-n8_1mDTeQgIgBf-nWaNa6MQlrLh/view" target="_blank" class="btn btn--outline btn--sm">Resume</a>
-                        </div>
-                    </div>
-                    <div class="hero__image">
-                        <img src="img/avatar.jpg" alt="Sankul Garg" />
-                    </div>                    
-            </div>
-        </section>
+<nav>
+  <div class="nav-in">
+    <a class="logo" href="#top" aria-label="Sankul Garg — home">
+      <span class="logo-mark">S</span>
+      <span>Sankul Garg<small>Engineering Leader</small></span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="nav-cta" href="mailto:connect@sankulgarg.com">Get in touch</a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
 
-        <!-- About Section -->
-        <section class="about section" id="about">
-            <div class="container">
-                <h2 class="section__title">About Me</h2>
-                <div class="about__container">
-                    <div class="about__content">
-                        <p class="about__description">
-                            I am an experienced Java Developer with 9 years in software development, specializing in building scalable, high-performance solutions with a strong focus on the Fintech domain. I'm known for driving innovation, optimizing system architectures, and delivering impactful results in fast-paced, high-demand environments.
-                        </p>
-                        <p class="about__description">
-                            I have proven ability to lead cross-functional teams and align technical strategies with business objectives. Currently serving as Lead Technical Development at Zeta, where I lead a team of 14 engineers designing mission-critical payment systems.
-                        </p>
-                        <div class="about__info">
-                            <div class="about__info-item">
-                                <span class="about__info-title">9</span>
-                                <span class="about__info-name">Years Experience</span>
-                            </div>
-                            <div class="about__info-item">
-                                <span class="about__info-title">15+</span>
-                                <span class="about__info-name">Team Members Led</span>
-                            </div>
-                            <div class="about__info-item">
-                                <span class="about__info-title">3K</span>
-                                <span class="about__info-name">TPS Handled</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow reveal"><span class="dot"></span> Open to leadership roles · Dubai · Singapore · EU · US · Bangalore</span>
+    <h1 class="reveal">Building payment systems the world <em>trusts at scale.</em></h1>
+    <p class="hero-role reveal">I&rsquo;m <strong>Sankul Garg</strong>, Engineering Manager / Lead Technical Development at <strong>Zeta</strong> — leading a <strong>14-engineer team</strong> running card payments across <strong>4 banks and 4 networks</strong> (Visa, RuPay, Mastercard, UPI), processing millions of transactions a day at <strong>3,000 TPS peak</strong>. 10+ years across payments, AI/GenAI and platforms.</p>
+    <div class="hero-ctas reveal">
+      <a class="btn btn-primary" href="mailto:connect@sankulgarg.com">Start a conversation →</a>
+      <a class="btn btn-ghost" href="https://in.linkedin.com/in/sankul-garg" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost" href="https://github.com/SankulGarg" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="hero-meta reveal">
+      <span>Based in Gurgaon, India</span>
+      <span>Payments · AI/GenAI · Platforms</span>
+      <span>People leadership · Architecture · Delivery</span>
+    </div>
 
-        <!-- Experience Section -->
-        <section class="experience section" id="experience">
-            <div class="container">
-                <h2 class="section__title">Experience</h2>
-                <div class="timeline">
-                    <div class="timeline__item">
-                        <div class="timeline__marker"></div>
-                        <div class="timeline__content">
-                            <div class="timeline__date">Sept 2021 – Present</div>
-                            <h3 class="timeline__title">Lead Technical Development</h3>
-                            <h4 class="timeline__company">Zeta</h4>
-                            <ul class="timeline__achievements">
-                                <li>Leading a team of 12 engineers to design and implement mission-critical payment systems, optimizing payment lifecycle management across UPI, Credit/Prepaid Cards, NFC, and Credit Lines</li>
-                                <li>Designed and delivered scalable, highly available systems for Visa, Rupay, and Mastercard settlements, processing millions of transactions daily</li>
-                                <li>Mentored junior and senior engineers, fostering a collaborative team culture, leading to a 25% increase in employee satisfaction and retention</li>
-                                <li>Led development of critical features like Credit Transactions, Pre-Authorizations, and UPI on Credit</li>
-                                <li>Optimized high-volume transaction handling during major events, ensuring seamless peak-load performance of 3k TPS</li>
-                            </ul>
-                        </div>
-                    </div>
+    <div class="metrics">
+      <div class="metric reveal"><b>3,000<sup> TPS</sup></b><span>Peak transaction throughput on production payment rails</span></div>
+      <div class="metric reveal"><b>14</b><span>Engineers led — hiring, mentoring, release planning, solutioning</span></div>
+      <div class="metric reveal"><b>4 × 4</b><span>Banks × networks: Visa, RuPay, Mastercard &amp; UPI</span></div>
+      <div class="metric reveal"><b>10<sup>+ yrs</sup></b><span>Engineering &amp; leadership across fintech and platforms</span></div>
+    </div>
+  </div>
+</header>
 
-                    <div class="timeline__item">
-                        <div class="timeline__marker"></div>
-                        <div class="timeline__content">
-                            <div class="timeline__date">Nov 2020 – Sept 2021</div>
-                            <h3 class="timeline__title">Staff Engineer</h3>
-                            <h4 class="timeline__company">Nagarro</h4>
-                            <ul class="timeline__achievements">
-                                <li>Served as a Technical Leader for two prominent banking institutions—one based in the Nordic region and the other in Indonesia</li>
-                                <li>Led the technical development of a Payment wallet application</li>
-                                <li>Led the Adoption of Double Entry accounting system</li>
-                                <li>Provided strategic guidance on database architecture, system workflows, and overall application design</li>
-                            </ul>
-                        </div>
-                    </div>
+<div class="wrap"><div class="divider"></div></div>
 
-                    <div class="timeline__item">
-                        <div class="timeline__marker"></div>
-                        <div class="timeline__content">
-                            <div class="timeline__date">Mar 2017 – Nov 2020</div>
-                            <h3 class="timeline__title">Senior System Engineer</h3>
-                            <h4 class="timeline__company">Group 4 Securicor</h4>
-                            <ul class="timeline__achievements">
-                                <li>Part of COE team and Architect Team contributing on all new frameworks</li>
-                                <li>Migration from GCP App Engine only Services to more robust and general SAAS products and saved the organisation $70,000 a month</li>
-                                <li>Incorporation of ELK stack using custom Logging and Tracing Framework</li>
-                                <li>Setup Apigee API Manager on Public-Private network</li>
-                                <li>Worked as Subject Matter Expert (SME) of Payroll Module, Building Predicted Pay, Batch Processing</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-kicker">01 — About</div>
+      <h2>Leadership where reliability <em>is the product.</em></h2>
+      <p class="sec-sub">Payments leave no room for &ldquo;mostly works.&rdquo; For over a decade I&rsquo;ve built and led teams shipping systems where correctness, latency and uptime are measured in money — and lately, where AI has to earn its place inside that bar.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar reveal">
+        <div class="num">/ 01</div>
+        <h3>Payments at scale</h3>
+        <p>Card issuing and transaction processing across four banks and four networks. Millions of transactions daily, engineered for peak-load correctness — authorisation paths, network compliance and failure handling that holds at 3,000 TPS.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="num">/ 02</div>
+        <h3>AI, applied with rigour</h3>
+        <p>GenAI and RAG systems, local LLM deployments, and an MCP-based LLM-agent testing framework validating 200+ transaction types — bringing agent workflows into regulated, high-stakes engineering without lowering the quality bar.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="num">/ 03</div>
+        <h3>Teams that ship</h3>
+        <p>Full ownership of hiring, mentoring, release planning and solutioning for a 14-engineer organisation. Architecture leadership since 2017, with a track record of platform work that compounds — including a $70K/month cloud saving.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-        <!-- Skills Section -->
-        <section class="skills section" id="skills">
-            <div class="container">
-                <h2 class="section__title">Skills</h2>
-                <div class="skills__container">
-                    <div class="skills__category">
-                        <h3 class="skills__category-title">Development Stack</h3>
-                        <div class="skills__list">
-                            <span class="skill-tag">Java</span>
-                            <span class="skill-tag">Spring MVC</span>
-                            <span class="skill-tag">Spring-boot</span>
-                            <span class="skill-tag">Microservice</span>
-                            <span class="skill-tag">Hibernate</span>
-                            <span class="skill-tag">Maven</span>
-                            <span class="skill-tag">Guice</span>
-                            <span class="skill-tag">RESTful</span>
-                            <span class="skill-tag">OpenAPI</span>
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">Painless</span>
-                        </div>
-                    </div>
+<div class="wrap"><div class="divider"></div></div>
 
-                    <div class="skills__category">
-                        <h3 class="skills__category-title">Cloud Stack</h3>
-                        <div class="skills__list">
-                            <span class="skill-tag">Kubernetes</span>
-                            <span class="skill-tag">Dialogflow</span>
-                            <span class="skill-tag">Docker</span>
-                            <span class="skill-tag">Google Cloud Platform</span>
-                            <span class="skill-tag">Apigee</span>
-                            <span class="skill-tag">Amazon Web Services</span>
-                            <span class="skill-tag">ELK</span>
-                            <span class="skill-tag">EC2</span>
-                            <span class="skill-tag">RDS</span>
-                            <span class="skill-tag">Jenkins</span>
-                            <span class="skill-tag">Consul</span>
-                            <span class="skill-tag">Eureka</span>
-                            <span class="skill-tag">Load Balancer</span>
-                        </div>
-                    </div>
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-kicker">02 — Experience</div>
+      <h2>A decade of <em>shipping what matters.</em></h2>
+    </div>
 
-                    <div class="skills__category">
-                        <h3 class="skills__category-title">Database Systems</h3>
-                        <div class="skills__list">
-                            <span class="skill-tag">PostgreSQL</span>
-                            <span class="skill-tag">MongoDB</span>
-                            <span class="skill-tag">MySQL</span>
-                            <span class="skill-tag">Redis</span>
-                            <span class="skill-tag">openSearch</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <article class="role reveal">
+      <div class="role-when"><b>Sep 2021 — Present</b>Zeta</div>
+      <div>
+        <h3>Engineering Manager / Lead Technical Development <span>· Zeta</span></h3>
+        <p class="scope">Leading the payments engineering team behind card programmes for four banks across Visa, RuPay, Mastercard and UPI — owning people, architecture, releases and customer solutioning end to end.</p>
+        <ul class="wins">
+          <li><b>14-engineer team</b> — hiring, mentoring, performance and growth</li>
+          <li><b>Millions of transactions daily</b>, 3,000 TPS peak, across 4 banks × 4 networks</li>
+          <li><b>GenAI/RAG &amp; local LLMs</b> applied to payments engineering workflows</li>
+          <li><b>MCP LLM-agent testing framework</b> covering 200+ transaction types</li>
+          <li><b>Release planning &amp; solutioning</b> as core day-to-day leadership</li>
+          <li>Customer-facing delivery with banks and network partners</li>
+        </ul>
+        <div class="tags"><span class="tag">Payments</span><span class="tag">Visa · RuPay · Mastercard · UPI</span><span class="tag">GenAI / RAG</span><span class="tag">MCP Agents</span><span class="tag">Team Leadership</span></div>
+      </div>
+    </article>
 
-        <!-- Projects Section -->
-        <section class="projects section" id="projects">
-            <div class="container">
-                <h2 class="section__title">Featured Projects</h2>
-                <div class="projects__container">
-                    <article class="project__card card">
-                        <div class="card__body">
-                            <h3 class="project__title">Payment Systems at Zeta</h3>
-                            <span class="project__type status status--info">Professional</span>
-                            <p class="project__description">
-                                Led development of mission-critical payment systems processing millions of transactions daily across UPI, Credit/Prepaid Cards, NFC, and Credit Lines.
-                            </p>
-                            <div class="project__tech">
-                                <span class="skill-tag skill-tag--small">Java</span>
-                                <span class="skill-tag skill-tag--small">Microservices</span>
-                                <span class="skill-tag skill-tag--small">Payment Systems</span>
-                            </div>
-                        </div>
-                    </article>
+    <article class="role reveal">
+      <div class="role-when"><b>Nov 2020 — Sep 2021</b>Nagarro · Gurgaon</div>
+      <div>
+        <h3>Staff Engineer <span>· Nagarro</span></h3>
+        <p class="scope">Senior individual-contributor role driving design and delivery of enterprise systems, setting technical direction across services.</p>
+        <ul class="wins">
+          <li>Architecture and design leadership for distributed backend systems</li>
+          <li>Hands-on delivery in Java-based enterprise platforms</li>
+        </ul>
+        <div class="tags"><span class="tag">Staff Engineering</span><span class="tag">Distributed Systems</span><span class="tag">Java</span></div>
+      </div>
+    </article>
 
-                    <article class="project__card card">
-                        <div class="card__body">
-                            <h3 class="project__title">LoggingAndTracing Framework</h3>
-                            <span class="project__type status status--success">Open Source</span>
-                            <p class="project__description">
-                                Annotation based logging setup along with inbuilt features such as request tracing and multilingual exception handling. Published to central maven repository.
-                            </p>
-                            <div class="project__tech">
-                                <span class="skill-tag skill-tag--small">Java</span>
-                                <span class="skill-tag skill-tag--small">Maven</span>
-                                <span class="skill-tag skill-tag--small">Framework</span>
-                            </div>
-                            <div class="project__links">
-                                <a href="https://github.com/SankulGarg/LoggingAndTracing" target="_blank" class="btn btn--sm btn--outline">View on GitHub</a>
-                            </div>
-                        </div>
-                    </article>
+    <article class="role reveal">
+      <div class="role-when"><b>Mar 2017 — Nov 2020</b>Group 4 Securicor</div>
+      <div>
+        <h3>Senior System Engineer <span>· Group 4 Securicor</span></h3>
+        <p class="scope">Built cloud platform foundations and observability tooling — work that later became open source used beyond the company.</p>
+        <ul class="wins">
+          <li><b>GCP App Engine → SaaS migration</b> saving <b>$70K/month</b> in cloud costs</li>
+          <li><b>ELK Logging &amp; Tracing Framework</b> — published to Maven Central, open-sourced on GitHub</li>
+          <li>Architecture decisions led from the start of my career — 8–10 years of architecture leadership</li>
+        </ul>
+        <div class="tags"><span class="tag">GCP</span><span class="tag">ELK / Observability</span><span class="tag">Cloud Migration</span><span class="tag">Open Source</span></div>
+      </div>
+    </article>
+  </div>
+</section>
 
-                    <article class="project__card card">
-                        <div class="card__body">
-                            <h3 class="project__title">MEMEit</h3>
-                            <span class="project__type status status--warning">Personal Startup</span>
-                            <p class="project__description">
-                                Social media Network startup which revolved around MEMES Generator with all social media features. Daily Contests and Rewarding System. More than 10K+ Downloads.
-                            </p>
-                            <div class="project__tech">
-                                <span class="skill-tag skill-tag--small">Mobile App</span>
-                                <span class="skill-tag skill-tag--small">Social Media</span>
-                                <span class="skill-tag skill-tag--small">Startup</span>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
+<div class="wrap"><div class="divider"></div></div>
 
-        <!-- Contact Section -->
-        <section class="contact section" id="contact">
-            <div class="container">
-                <h2 class="section__title">Contact Me</h2>
-                <div class="contact__container">
-                    <div class="contact__info">
-                        <div class="contact__info-item">
-                            <h3 class="contact__info-title">Email</h3>
-                            <p>gargsankul@gmail.com</p>
-                        </div>
-                        <div class="contact__info-item">
-                            <h3 class="contact__info-title">Phone</h3>
-                            <p>+918800303360</p>
-                        </div>
-                        <div class="contact__info-item">
-                            <h3 class="contact__info-title">Location</h3>
-                            <p>Bengaluru, Karnataka, India</p>
-                        </div>
-                        <div class="contact__info-item">
-                            <h3 class="contact__info-title">Connect</h3>
-                            <div class="contact__social">
-                                <a href="https://in.linkedin.com/in/sankul-garg" target="_blank" class="btn btn--outline btn--sm">LinkedIn</a>
-                                <a href="http://www.sankulgarg.com" target="_blank" class="btn btn--outline btn--sm">Website</a>
-                            </div>
-                        </div>
-                    </div>
-                    <form class="contact__form" id="contact-form">
-                        <div class="form-group">
-                            <label for="name" class="form-label">Name</label>
-                            <input type="text" class="form-control" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email" class="form-label">Email</label>
-                            <input type="email" class="form-control" id="email" name="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject" class="form-label">Subject</label>
-                            <input type="text" class="form-control" id="subject" name="subject" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message" class="form-label">Message</label>
-                            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-kicker">03 — Selected Work</div>
+      <h2>Built, shipped, <em>used.</em></h2>
+      <p class="sec-sub">Open source and products from outside the day job — the same instinct: find the painful problem, build the tool, put it in people&rsquo;s hands.</p>
+    </div>
+    <div class="projects">
+      <div class="project reveal">
+        <div class="kind">Open Source · Observability</div>
+        <h3>Logging &amp; Tracing Framework</h3>
+        <p>An ELK-based logging and distributed-tracing framework for Java services — structured logs, trace correlation and production debugging made sane. Published to Maven Central for any team to adopt.</p>
+        <div class="stat"><b>Maven Central</b> · ELK stack · Java</div>
+        <a class="more" href="https://github.com/SankulGarg/LoggingAndTracing" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+      <div class="project reveal">
+        <div class="kind">AI · RAG · Local LLMs</div>
+        <h3>localGPT</h3>
+        <p>Retrieval-augmented generation running on local LLMs — private, offline-capable document intelligence. The same RAG thinking I now apply to payments engineering at Zeta.</p>
+        <div class="stat"><b>RAG</b> · Local inference · Privacy-first</div>
+        <a class="more" href="https://github.com/SankulGarg" target="_blank" rel="noopener">Explore on GitHub →</a>
+      </div>
+      <div class="project reveal">
+        <div class="kind">AI · Streaming</div>
+        <h3>AI Model Stream</h3>
+        <p>Streaming infrastructure for AI model outputs — low-latency token delivery and the plumbing that makes LLM products feel instant instead of batchy.</p>
+        <div class="stat"><b>Streaming</b> · LLM infrastructure</div>
+        <a class="more" href="https://github.com/SankulGarg" target="_blank" rel="noopener">Explore on GitHub →</a>
+      </div>
+      <div class="project reveal">
+        <div class="kind">Product · Consumer</div>
+        <h3>MEMEit</h3>
+        <p>A consumer meme-creation app, designed, built and shipped end to end — proof of product instinct alongside platform depth. Discontinued, but the lessons in distribution stuck.</p>
+        <div class="stat"><b>10K+ downloads</b> · Shipped consumer product</div>
+      </div>
+      <div class="project reveal">
+        <div class="kind">AI Agents · Testing</div>
+        <h3>MCP Agent Testing Framework</h3>
+        <p>An MCP-based framework where LLM agents exercise payment flows across 200+ transaction types — turning manual regression into agent-driven validation inside a regulated domain.</p>
+        <div class="stat"><b>200+ transaction types</b> · MCP · LLM agents</div>
+      </div>
+      <div class="project reveal">
+        <div class="kind">Platform · Cloud</div>
+        <h3>Cloud Migration Programme</h3>
+        <p>Led migration from GCP App Engine to a SaaS architecture — re-platforming without downtime drama, and a run-rate saving most teams only put in slide decks.</p>
+        <div class="stat"><b>$70K/month saved</b> · GCP · SaaS</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer__content">
-                <p>&copy; 2025 Sankul Garg. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+<div class="wrap"><div class="divider"></div></div>
 
-    <script src="app.js"></script>
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-kicker">04 — Capabilities</div>
+      <h2>Depth where it counts, <em>range where it helps.</em></h2>
+    </div>
+    <div class="skills">
+      <div class="skill-group reveal">
+        <h3>Leadership</h3>
+        <ul>
+          <li><b>Engineering management</b> — 14-engineer team</li>
+          <li><b>Hiring &amp; mentoring</b> end to end</li>
+          <li><b>Release planning</b> &amp; delivery ownership</li>
+          <li><b>Architecture leadership</b> since 2017</li>
+          <li>Customer &amp; partner solutioning</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3>AI / GenAI</h3>
+        <ul>
+          <li><b>GenAI &amp; RAG</b> systems in production</li>
+          <li><b>Local LLMs</b> &amp; private inference</li>
+          <li><b>MCP</b> &amp; LLM-agent frameworks</li>
+          <li>AI-assisted testing &amp; validation</li>
+          <li>LLM streaming infrastructure</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Payments / Fintech</h3>
+        <ul>
+          <li><b>Card payments</b> — issuing &amp; processing</li>
+          <li><b>Visa · RuPay · Mastercard · UPI</b></li>
+          <li>High-throughput transaction systems</li>
+          <li>Multi-bank platform delivery</li>
+          <li>Network compliance &amp; reliability</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Backend &amp; Distributed</h3>
+        <ul>
+          <li><b>Java</b> enterprise platforms</li>
+          <li>Distributed systems design</li>
+          <li>APIs &amp; service architecture</li>
+          <li>Performance at 3,000 TPS peak</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Cloud</h3>
+        <ul>
+          <li><b>GCP</b> — App Engine, SaaS migration</li>
+          <li><b>AWS</b> — EC2, RDS</li>
+          <li>Cloud cost optimisation ($70K/mo)</li>
+          <li>Platform re-architecture</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Observability</h3>
+        <ul>
+          <li><b>ELK stack</b> — logging &amp; tracing</li>
+          <li>Distributed tracing frameworks</li>
+          <li>Production debugging at scale</li>
+          <li>Open-source tooling (Maven Central)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section id="recognition">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-kicker">05 — Recognition</div>
+      <h2>Published &amp; <em>credentialed.</em></h2>
+    </div>
+    <div class="recog">
+      <div class="recog-card reveal">
+        <h3>&ldquo;Gesture Recognition Technology&rdquo;</h3>
+        <p>Peer-reviewed publication presented at Cognition-2015 and published in the International Journal of Computer Applications (IJCA) — early work in human–computer interaction that predates the current AI wave.</p>
+        <div class="meta">COGNITION-2015 · IJCA</div>
+      </div>
+      <div class="recog-card reveal">
+        <h3>B.Tech, Computer Science</h3>
+        <p>Engineering foundation from 2016, followed immediately by a decade of production systems — from cloud platforms and observability to payments infrastructure and applied AI leadership.</p>
+        <div class="meta">CLASS OF 2016 · 10+ YEARS IN INDUSTRY</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="divider"></div></div>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-kicker reveal" style="text-align:center">06 — Contact</div>
+    <h2 class="reveal">Let&rsquo;s build what&rsquo;s <em>next.</em></h2>
+    <p class="reveal">I&rsquo;m exploring senior engineering leadership roles — Head / Director / Senior EM and staff-plus tracks — where payments depth and applied AI leadership compound. If that&rsquo;s your team, I&rsquo;d like to hear about it.</p>
+    <div class="hero-ctas reveal">
+      <a class="btn btn-primary" href="mailto:connect@sankulgarg.com">connect@sankulgarg.com</a>
+      <a class="btn btn-ghost" href="https://in.linkedin.com/in/sankul-garg" target="_blank" rel="noopener">LinkedIn →</a>
+      <a class="btn btn-ghost" href="https://github.com/SankulGarg" target="_blank" rel="noopener">GitHub →</a>
+    </div>
+    <div class="open-to reveal">
+      <span>Open to <b>Dubai</b></span><span><b>Singapore</b></span><span><b>EU</b></span><span><b>US</b></span><span><b>Bangalore</b></span><span>Based in <b>Gurgaon</b></span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="year">2026</span> Sankul Garg · www.sankulgarg.com</div>
+    <div class="foot-links">
+      <a href="mailto:connect@sankulgarg.com">Email</a>
+      <a href="https://in.linkedin.com/in/sankul-garg" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/SankulGarg" target="_blank" rel="noopener">GitHub</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'),links=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){links.classList.remove('open');burger.textContent='☰';burger.setAttribute('aria-expanded','false');}
+  });
+  document.getElementById('year').textContent=new Date().getFullYear();
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el,i){
+    el.style.transitionDelay=(Math.min(i%4,3)*70)+'ms';
+    io.observe(el);
+  });
+})();
+</script>
 </body>
 </html>
